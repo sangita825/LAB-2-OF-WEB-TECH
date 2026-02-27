@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE books SYSTEM "books.dtd">
+<books>
+  <book>
+    <title>The jungle book </title>
+    <author>Sangita Shrestha</author>
+    <isbn>9765013341</isbn>
+    <publisher>Himalayan java Reads</publisher>
+    <edition>1st</edition>
+    <price currency="NPR">670</price>
+  </book>
+</books>

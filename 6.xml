@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<university xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="file:/C:/Users/ACER/OneDrive/Desktop/lAB%20REPORT%202/6.xsd">
+    <school schoolId="SCH001">
+        <name>School of Computer Science</name>
+        <location>Kathmandu</location>
+        <location>Lalitpur</location>
+
+        <staffList>
+            <staff staffId="ST001">
+                <staffName>Ram Sharma</staffName>
+                <title>Professor</title>
+                <category>academic</category>
+            </staff>
+
+            <staff staffId="ST002">
+                <staffName>Sita Thapa</staffName>
+                <title></title>
+                <category>general</category>
+            </staff>
+
+            <staff staffId="ST003">
+                <staffName>Hari Koirala</staffName>
+                <title>Lab Assistant</title>
+                <category>technical</category>
+            </staff>
+        </staffList>
+    </school>
+</university>

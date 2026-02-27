@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="products.xsl"?>
+<products xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="products.xsd">
+
+    <product>
+        <productname>Laptop</productname>
+        <category>Electronics</category>
+        <price>800</price>
+        <quantity>15</quantity>
+    </product>
+
+    <product>
+        <productname>Mouse</productname>
+        <category>Electronics</category>
+        <price>20</price>
+        <quantity>5</quantity>
+    </product>
+
+    <product>
+        <productname>Chair</productname>
+        <category>Furniture</category>
+        <price>100</price>
+        <quantity>20</quantity>
+    </product>
+
+</products>

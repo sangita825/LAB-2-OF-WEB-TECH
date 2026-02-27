@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="4books.xsd">
+
+    <book ISBN="978-1234567890">
+        <title>XML Fundamentals</title>
+
+        <author title="mr">
+            <name>
+                <firstname>Ram</firstname>
+                <middlename>Kumar</middlename>
+                <lastname>Sharma</lastname>
+            </name>
+            <phone>9800000000</phone>
+            <email>ram@gmail.com</email>
+        </author>
+
+        <author>
+            <name>
+                <firstname>Sita</firstname>
+                <lastname>Adhikari</lastname>
+            </name>
+            <phone>9811111111</phone>
+            <email>sita@gmail.com</email>
+        </author>
+
+        <pageNo>350</pageNo>
+        <price currency="NPR">550</price>
+    </book>
+
+</books>

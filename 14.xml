@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catallog.xsl"?>
+<catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="catallog.xsd">
+    <book id="bk101">
+        <author>Gambardella, Matthew</author>
+        <title>XML Developer's Guide</title>
+        <genre>Computer</genre>
+        <price>44.95</price>
+        <publish_date>2000-10-01</publish_date>
+        <description>An in-depth look at creating applications with XML.</description>
+    </book>
+
+    <book id="bk102">
+        <author>Buneman, Peter</author>
+        <title>XML Fundamentals</title>
+        <genre>Computer</genre>
+        <price>39.95</price>
+        <publish_date>1992-03-25</publish_date>
+        <description>Introduction to XML concepts and design.</description>
+    </book>
+
+    <book id="bk103">
+        <author>Stevens, W.</author>
+        <title>Advanced XML</title>
+        <genre>Computer</genre>
+        <price>49.50</price>
+        <publish_date>2005-06-15</publish_date>
+        <description>Advanced techniques in XML processing.</description>
+    </book>
+
+    <book id="bk104">
+        <author>Ray, Erik</author>
+        <title>Learning XML</title>
+        <genre>Computer</genre>
+        <price>29.95</price>
+        <publish_date>2003-09-10</publish_date>
+        <description>A beginner-friendly guide to XML.</description>
+    </book>
+
+    <book id="bk105">
+        <author>Harold, Elliotte</author>
+        <title>XML Bible</title>
+        <genre>Computer</genre>
+        <price>59.99</price>
+        <publish_date>2001-12-01</publish_date>
+        <description>Comprehensive reference for XML.</description>
+    </book>
+</catalog>

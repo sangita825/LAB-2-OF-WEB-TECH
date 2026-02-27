@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<movies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:noNamespaceSchemaLocation="Movie.xsd">
+
+    <Movie id="m101">
+        <title>Interstellar</title>
+        <year>2014</year>
+        <director name="Christopher Nolan">Christopher Nolan</director>
+        <comment lang="en">Absolutely breathtaking visuals.</comment>
+        <newcomment>A masterpiece of modern sci-fi.</newcomment>
+    </Movie>
+
+    <Movie id="m102">
+        <title>Parasite</title>
+        <year>2019</year>
+        <director name="Bong Joon-ho">Bong Joon-ho</director>
+        <comment lang="ko">놀라운 영화입니다.</comment>
+        <comment lang="en">Incredible storytelling.</comment>
+    </Movie>
+
+</movies>

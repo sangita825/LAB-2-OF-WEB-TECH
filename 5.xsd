@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- DOB type AD / BS -->
+    <xs:simpleType name="dobType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="AD"/>
+            <xs:enumeration value="BS"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Address type -->
+    <xs:simpleType name="addressType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="permanent"/>
+            <xs:enumeration value="temporary"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Root element -->
+    <xs:element name="students">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="student" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <!-- Name -->
+                            <xs:element name="name">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="firstname" type="xs:string"/>
+                                        <xs:element name="middlename" type="xs:string" minOccurs="0"/>
+                                        <xs:element name="lastname" type="xs:string"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <!-- Email -->
+                            <xs:element name="email" type="xs:string"/>
+
+                            <!-- Phone -->
+                            <xs:element name="phone" type="xs:string"/>
+
+                            <!-- Address -->
+                            <xs:element name="address">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:string">
+                                            <xs:attribute name="type" type="addressType" use="required"/>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <!-- DOB (YYYY-MM-DD handled by xs:date) -->
+                            <xs:element name="dob">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:date">
+                                            <xs:attribute name="type" type="dobType" use="required"/>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+
+                        </xs:sequence>
+
+                        <!-- Unique Roll Number -->
+                        <xs:attribute name="rollno" type="xs:integer" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

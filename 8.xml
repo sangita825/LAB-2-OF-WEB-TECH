@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="oceans.xsl"?>
+<oceans>
+    <title>World Oceans</title>
+    <ocean>
+        <name>Pacific Ocean</name>
+        <area>168.7</area>
+        <mean-depth>4280</mean-depth>
+    </ocean>
+    <ocean>
+        <name>Atlantic Ocean</name>
+        <area>85.1</area>
+        <mean-depth>3646</mean-depth>
+    </ocean>
+</oceans>

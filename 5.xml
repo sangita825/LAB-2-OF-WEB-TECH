@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="students.xsd">
+
+    <student rollno="1">
+        <name>
+            <firstname>Sangita</firstname>
+            <middlename>Kumari</middlename>
+            <lastname>Shrestha</lastname>
+        </name>
+
+        <email>sangita@gmail.com</email>
+        <phone>9812345678</phone>
+
+        <address type="permanent">Kathmandu</address>
+
+        <dob type="AD">2003-02-19</dob>
+    </student>
+
+    <student rollno="2">
+        <name>
+            <firstname>Ram</firstname>
+            <lastname>Adhikari</lastname>
+        </name>
+
+        <email>ram@gmail.com</email>
+        <phone>9712345678</phone>
+
+        <address type="temporary">Pokhara</address>
+
+        <dob type="BS">2060-10-15</dob>
+    </student>
+
+</students>
